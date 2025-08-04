@@ -1,0 +1,15 @@
+class User {
+  final int id;
+  final String name;
+  final String email;
+
+  User({required this.id, required this.name, required this.email});
+
+  factory User.fromJson(Map<String, dynamic> userData) => User(
+    id: userData['id'],
+    name: userData['name'],
+    email: userData['email'],
+  );
+}
+
+List<User> users = [];
